@@ -1,6 +1,6 @@
 {
   "name": "dsh-amdkey",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "AMD Radeon Cloud 多 Key 轮换：本地代理自动切换 key，按响应判定配额耗尽，24 小时冷却。",
   "type": "module",
   "main": "lib/index.js",
@@ -16,7 +16,8 @@
     "locale",
     "cordis.patch.yml",
     "README.md",
-    "assets"
+    "assets",
+    "CHANGELOG.md"
   ],
   "keywords": [
     "dsh",
